@@ -144,8 +144,7 @@ _Proof._ 将 $f, g$ 按上述标准正交基展开，有
 
 $$
 \begin{aligned}
-\langle f, g \rangle
-&= \sum_{a, b \in G} \hat{f}(a) \overline{\hat{g}(b)} \langle \chi_a, \chi_b \rangle \\
+\langle f, g \rangle &= \sum_{a, b \in G} \hat{f}(a) \overline{\hat{g}(b)} \langle \chi_a, \chi_b \rangle \\
 &= \sum_{a \in G} \hat{f}(a) \overline{\hat{g}(a)}
 \end{aligned}
 $$
@@ -210,8 +209,7 @@ _Proof._ 由 $\chi_b(x - y) = \chi_b(x) \overline{\chi_b(y)}$ 及 **定理 17.1.
 
 $$
 \begin{aligned}
-(\chi_a \circ \chi_b)(x)
-&= \frac{1}{N} \sum_{y \in G} \chi_a(y) \chi_b(x - y) \\
+(\chi_a \circ \chi_b)(x) &= \frac{1}{N} \sum_{y \in G} \chi_a(y) \chi_b(x - y) \\
 &= \chi_b(x) \frac{1}{N} \sum_{y \in G} \chi_a(y) \overline{\chi_b(y)} \\
 &= \chi_b(x) \langle \chi_a, \chi_b \rangle \\
 &= [a = b] \chi_b(x)
@@ -505,8 +503,7 @@ _Proof._ 固定 $a \in \mathbb{Z}_M$，记 $z = \omega_M^{-a}$。由各系数的
 
 $$
 \begin{aligned}
-\mathbb{E}_C[|\mathcal{F} D_C(a)|^2]
-&= |z - 1|^2 \left( \mathbb{E}_{c \sim U([B])} \left|\frac{1 + z^c}{2}\right|^2 \right)^m \\
+\mathbb{E}_C[|\mathcal{F} D_C(a)|^2] &= |z - 1|^2 \left( \mathbb{E}_{c \sim U([B])} \left|\frac{1 + z^c}{2}\right|^2 \right)^m \\
 &= |z - 1|^2 \left( \frac{1}{2} + \frac{1}{2} \text{Re} \left( \frac{1}{B} \sum_{c = 1}^B z^c \right) \right)^m
 \end{aligned}
 $$
@@ -575,9 +572,7 @@ $$
 在 $\mathbb{Z}_2^4$ 上，将一个输入写为 $(u, v)$，其中 $u, v \in \mathbb{Z}_2^2$。固定 $a = 0110$，以 $u, v$ 为行、列标，则
 
 $$
-(\chi_{0110}(u, v))_{u, v}
-= (\chi_{01}(u) \chi_{10}(v))_{u, v}
-= \begin{bmatrix} 1 \\ -1 \\ 1 \\ -1 \end{bmatrix} \begin{bmatrix} 1 & 1 & -1 & -1 \end{bmatrix}
+(\chi_{0110}(u, v))_{u, v} = (\chi_{01}(u) \chi_{10}(v))_{u, v} = \begin{bmatrix} 1 \\ -1 \\ 1 \\ -1 \end{bmatrix} \begin{bmatrix} 1 & 1 & -1 & -1 \end{bmatrix}
 $$
 
 这里的 $16$ 个元素是同一个特征在 $16$ 个输入上的取值。

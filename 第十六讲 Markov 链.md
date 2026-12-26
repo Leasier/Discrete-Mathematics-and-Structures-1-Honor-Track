@@ -495,7 +495,7 @@ $$
 
 #### 命题 16.5.2 (Metropolis 构造)
 
-> 设 $\pi$ 为 $\Omega$ 上严格为正的概率分布，$\Psi$ 为对称提议核。从状态 $x$ 提议 $y$ 后，以概率 $A_{x, y} = \min\left( 1, \dfrac{\pi(y)}{\pi(x)} \right)$ 接受，否则留在 $x$。所得转移核 $P$ 关于 $\pi$ 满足细致平衡。
+> 设 $\pi$ 为 $\Omega$ 上严格为正的概率分布，$\Psi$ 为对称提议核。从状态 $x$ 提议 $y$ 后，以概率 $A_{x, y} = \min \left( 1, \dfrac{\pi(y)}{\pi(x)} \right)$ 接受，否则留在 $x$。所得转移核 $P$ 关于 $\pi$ 满足细致平衡。
 
 _Proof._ 对 $y \neq x$，有 $P(y \mid x) = \Psi(y \mid x) A_{x, y}$，对角元由 $P(x \mid x) = 1 - \displaystyle\sum_{y \neq x} P(y \mid x)$ 给出。将接受概率代入，得
 
@@ -512,7 +512,7 @@ $$
 取均匀提议核 $\Psi(y \mid x) = \dfrac{1}{|\Omega|}$。设 $\Omega$ 为有限状态空间，$E: \Omega \to \mathbb{R}$ 为能量函数，希望从分布
 
 $$
-\pi(x) = Z^{-1} \exp\left( -\frac{E(x)}{T} \right), \quad Z = \sum_{x \in \Omega} \exp\left( -\frac{E(x)}{T} \right)
+\pi(x) = Z^{-1} \exp \left( -\frac{E(x)}{T} \right), \quad Z = \sum_{x \in \Omega} \exp \left( -\frac{E(x)}{T} \right)
 $$
 
 中采样，其中 $T > 0$ 为温度，$Z$ 为归一化常数。

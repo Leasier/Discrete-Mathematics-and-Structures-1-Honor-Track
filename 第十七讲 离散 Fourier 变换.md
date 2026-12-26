@@ -867,7 +867,7 @@ $$
 
 > 设 $n \in \mathbb{N}_+$，$p > n$ 为奇质数，记 $\lambda(x) = \left( \dfrac{x}{p} \right)$。任给 $y = (y_1, \cdots, y_n) \in \Omega_n$，令
 > $$
-> N_p(y) = \# \left\{ x \in \mathbb{F}_p \mid \lambda(x + i) = y_i, \forall i \in [n] \right\}
+> N_p(y) = \#\{x \in \mathbb{F}_p \mid \lambda(x + i) = y_i, \forall i \in [n]\}
 > $$
 > 则
 > $$
@@ -1397,7 +1397,7 @@ $$
 
 > 若 $(X, Y)$ 为 $\rho$-相关的，则 $(X, Y)$ 与 $(Y, X)$ 同分布。特别地，$Y$ 在 $\Omega_n$ 上均匀分布。
 
-_Proof._ 任给 $x, y \in \Omega_n$，记其 Hamming 距离为 $h = \# \left\{ i \in [n] \mid x_i \neq y_i \right\}$。由各位独立翻转可得
+_Proof._ 任给 $x, y \in \Omega_n$，记其 Hamming 距离为 $h = \#\{i \in [n] \mid x_i \neq y_i\}$。由各位独立翻转可得
 
 $$
 \mathbb{P}(X = x, Y = y) = \frac{1}{2^n} (1 - \delta)^{n - h} \delta^h
